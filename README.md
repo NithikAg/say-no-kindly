@@ -40,3 +40,5 @@ Built with AI assistance (Claude), including code and scenario text. No other pr
 
 ## Limits
 Typed replies are checked by simple keyword rules (mainly English), which can misread meaning. Scores are a learning aid, not a psychological assessment.
+
+
