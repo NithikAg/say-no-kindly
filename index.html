@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Practise saying no, kindly and clearly.">
+  <title>Say No, Kindly</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <div class="top">
+    <nav aria-label="Main">
+      <a class="brand" href="#top">✋ Say No, Kindly</a>
+      <button type="button" class="chip" id="theme">Theme</button>
+      <div class="links">
+        <a href="#practice">Practise</a>
+        <a href="#build">Message</a>
+        <a href="#game">Quiz game</a>
+        <a href="#arcade">Arcade</a>
+      </div>
+    </nav>
+  </div>
+  <header>
+    <p class="tag">What nobody taught us</p>
+    <h1>How to say <em>no</em><br>without losing people.</h1>
+    <p class="lead">School taught us formulas. Not what to type when a friend asks for money again. Practise here, where nothing can go wrong.</p>
+    <a class="btn" href="#practice">Start practising</a>
+  </header>
+
+  <main>
+    <section id="practice" aria-labelledby="h-practice">
+      <h2 id="h-practice">1. Practise</h2>
+      <p>Pick a situation. Reply. Then see what happens when they push back.</p>
+      <p id="progress"></p>
+      <progress id="bar" value="0" aria-label="Situations completed"></progress>
+      <div id="scenarios" class="chips"></div>
+      <div id="chat" class="card" aria-live="polite"></div>
+    </section>
+
+    <section id="build" aria-labelledby="h-build">
+      <h2 id="h-build">2. Write your real one</h2>
+      <p>Fill in what you need. Copy the message. What you type stays on your device unless you choose to send it.</p>
+      <form id="builder" class="card">
+        <label>Their name <input name="name" placeholder="Rahul" maxlength="30"></label>
+        <label>What you are saying no to <input name="ask" placeholder="lending money this month" maxlength="90"></label>
+        <label>What you can offer instead (optional) <input name="offer" placeholder="help you make a budget" maxlength="90"></label>
+        <label>Who are they?
+          <select name="tone">
+            <option value="friend">Friend</option>
+            <option value="family">Family</option>
+            <option value="work">Teacher, senior or boss</option>
+          </select>
+        </label>
+        <label>Message style
+          <select name="version">
+            <option value="warm">Warm</option>
+            <option value="short">Short</option>
+            <option value="firm">Firm</option>
+          </select>
+        </label>
+        <output id="message"></output>
+        <button type="button" class="btn" id="copy">Copy message</button>
+        <a class="chip" id="share" target="_blank" rel="noopener">Send on WhatsApp</a>
+      </form>
+    </section>
+
+    <section aria-labelledby="h-game">
+      <h2 id="h-game">Game: Yes or No?</h2>
+      <p>Not everything needs a no. Decide fast.</p>
+      <div id="game" class="card" aria-live="polite"></div>
+    </section>
+
+    <section id="arcade" aria-labelledby="h-arcade">
+      <h2 id="h-arcade">Arcade: Boundary Runner</h2>
+      <p>Tap the game (or press Space) to jump. Jump over red requests. Run into green ones.</p>
+      <canvas id="runner" width="600" height="260" tabindex="0" role="button" aria-label="Boundary Runner game. Press Space to start and jump."></canvas>
+    </section>
+
+    <section aria-labelledby="h-rule">
+      <h2 id="h-rule">Remember this</h2>
+      <ol class="rules">
+        <li><b>Care.</b> Show you heard them.</li>
+        <li><b>No.</b> Say it once, in plain words.</li>
+        <li><b>Offer.</b> Only if you really want to.</li>
+      </ol>
+      <p>You owe people honesty and respect. You do not owe them a long excuse. If saying no could put you in danger, don't handle it alone: tell someone you trust.</p>
+    </section>
+  </main>
+  <footer>
+    <p><b>✋ Say No, Kindly</b><br>Helping you set limits without losing people.</p>
+    <nav aria-label="Footer">
+      <a href="#practice">Practise</a>
+      <a href="#build">Message</a>
+      <a href="#arcade">Arcade</a>
+      <a href="#top">Back to top ↑</a>
+    </nav>
+    <p>Made for Anesthesia 2026 Hackathon · No sign-up · No tracking</p>
+  </footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="game.js"></script>
+  <script src="runner.js"></script>
+</body>
+</html>
